@@ -1,0 +1,25 @@
+node_modules
+dist
+dist-ssr
+*.local
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+bun.lockb
+
+# Нейросетевые инструменты и ассистенты
+.claude/
+CLAUDE.md
+.cursor/
+.aider*
+.specstory/
+.continue/
+
+# Отчёт и его генерация (md2gost) — не часть веб-приложения
+report.g.md
+*.g.md
+*.docx
+*.doc
+*.pdf
+imgs/
+md2gost_README.md
